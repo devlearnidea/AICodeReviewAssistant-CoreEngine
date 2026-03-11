@@ -1,4 +1,4 @@
-package com.devlearnidea.supportEntity;
+package com.devlearnidea.AICodeReviewAssistant_CoreEngine.supportEntity;
 
 import lombok.experimental.FieldNameConstants;
 import org.springframework.data.annotation.CreatedBy;

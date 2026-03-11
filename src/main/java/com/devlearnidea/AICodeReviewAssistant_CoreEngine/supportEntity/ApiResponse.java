@@ -1,4 +1,4 @@
-package com.devlearnidea.supportEntity;
+package com.devlearnidea.AICodeReviewAssistant_CoreEngine.supportEntity;
 
 import java.io.Serializable;
 

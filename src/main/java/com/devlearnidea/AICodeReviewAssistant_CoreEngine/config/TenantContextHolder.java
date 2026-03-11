@@ -1,6 +1,6 @@
-package com.devlearnidea.config;
+package com.devlearnidea.AICodeReviewAssistant_CoreEngine.config;
 
-import com.devlearnidea.utils.TenantContext;
+import com.devlearnidea.AICodeReviewAssistant_CoreEngine.utils.TenantContext;
 
 public final class TenantContextHolder
 {

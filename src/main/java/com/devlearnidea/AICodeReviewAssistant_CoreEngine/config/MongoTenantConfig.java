@@ -1,4 +1,4 @@
-package com.devlearnidea.config;
+package com.devlearnidea.AICodeReviewAssistant_CoreEngine.config;
 
 import com.mongodb.ConnectionString;
 import com.mongodb.MongoClientSettings;
@@ -9,7 +9,6 @@ import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.data.mongodb.core.MongoTemplate;
-
 import java.util.Map;
 import java.util.Objects;
 import java.util.concurrent.ConcurrentHashMap;
@@ -31,7 +30,7 @@ public class MongoTenantConfig
     {
         MongoClientSettings clientSettings = MongoClientSettings.builder()
                 .applyConnectionString(new ConnectionString(mongoUri))
-                .applicationName("UAE-DHA")
+                .applicationName("AI-CODE-ASSISTANT")
                 .readPreference(ReadPreference.nearest())
                 .applyToConnectionPoolSettings(builder -> builder
                         .maxSize(200)

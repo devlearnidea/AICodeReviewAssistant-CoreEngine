@@ -1,4 +1,4 @@
-package com.devlearnidea.utils;
+package com.devlearnidea.AICodeReviewAssistant_CoreEngine.utils;
 
 import lombok.Getter;
 import lombok.Setter;

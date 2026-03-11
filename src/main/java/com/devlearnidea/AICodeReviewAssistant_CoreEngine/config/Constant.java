@@ -1,4 +1,4 @@
-package com.devlearnidea.config;
+package com.devlearnidea.AICodeReviewAssistant_CoreEngine.config;
 
 import jakarta.annotation.PostConstruct;
 import lombok.Getter;

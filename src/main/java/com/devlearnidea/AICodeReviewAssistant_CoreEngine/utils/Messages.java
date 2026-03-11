@@ -1,4 +1,4 @@
-package com.devlearnidea.utils;
+package com.devlearnidea.AICodeReviewAssistant_CoreEngine.utils;
 
 public final class Messages {
     public static final String SUCCESS = "Success!!";

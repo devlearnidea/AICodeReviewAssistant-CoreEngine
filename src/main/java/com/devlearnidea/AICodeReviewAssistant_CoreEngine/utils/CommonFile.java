@@ -1,6 +1,6 @@
-package com.devlearnidea.utils;
+package com.devlearnidea.AICodeReviewAssistant_CoreEngine.utils;
 
-import com.devlearnidea.supportEntity.ApiResponse;
+import com.devlearnidea.AICodeReviewAssistant_CoreEngine.supportEntity.ApiResponse;
 import io.micrometer.common.util.StringUtils;
 import lombok.AllArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -10,7 +10,7 @@ import org.springframework.data.mongodb.core.query.Criteria;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Component;
 import org.springframework.util.CollectionUtils;
-import tools.jackson.databind.ObjectMapper;
+
 import java.time.Instant;
 import java.time.LocalDate;
 import java.time.ZoneId;
