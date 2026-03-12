@@ -1,0 +1,30 @@
+# Maven
+target/
+
+# Logs
+*.log
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS
+.DS_Store
+
+# Env
+.env
+
+# Build
+*.class
+*.jar
+
+# Secrets
+application.properties
+
+
+#target
+target/
+*.jar
+*.log
+.env
+application.properties

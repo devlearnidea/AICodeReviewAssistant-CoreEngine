@@ -1,6 +1,9 @@
 package com.devlearnidea.AICodeReviewAssistant_CoreEngine.utils;
 
 import com.devlearnidea.AICodeReviewAssistant_CoreEngine.supportEntity.ApiResponse;
+import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.databind.SerializationFeature;
+import com.fasterxml.jackson.datatype.jsr310.JavaTimeModule;
 import io.micrometer.common.util.StringUtils;
 import lombok.AllArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -24,7 +27,7 @@ import java.util.regex.Pattern;
 @AllArgsConstructor
 @Slf4j
 public class CommonFile {
-//    private static final ObjectMapper objectMapper = new ObjectMapper().registerModule(new JavaTimeModule());
+    private static final ObjectMapper objectMapper = new ObjectMapper().registerModule(new JavaTimeModule()).disable(SerializationFeature.WRITE_DATES_AS_TIMESTAMPS);
 
     public static String getCollectionName(Class<?> clazz)
     {
@@ -159,4 +162,21 @@ public class CommonFile {
         return null;
     }
 
+    public static <T> T parseJson(String json, Class<T> clazz) {
+        try {
+            return objectMapper.readValue(json, clazz);
+        } catch (Exception e) {
+            log.error("Failed to parse JSON to {}", clazz.getSimpleName(), e);
+            return null;
+        }
+    }
+
+    public static String toJson(Object obj) {
+        try {
+            return objectMapper.writeValueAsString(obj);
+        } catch (Exception e) {
+            log.error("Failed to convert object to JSON", e);
+            return null;
+        }
+    }
 }

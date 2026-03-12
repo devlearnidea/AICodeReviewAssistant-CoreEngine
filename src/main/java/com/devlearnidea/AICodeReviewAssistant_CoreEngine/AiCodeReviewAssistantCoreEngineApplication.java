@@ -9,5 +9,4 @@ public class AiCodeReviewAssistantCoreEngineApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(AiCodeReviewAssistantCoreEngineApplication.class, args);
 	}
-
 }
